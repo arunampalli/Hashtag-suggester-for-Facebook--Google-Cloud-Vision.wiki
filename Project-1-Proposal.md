@@ -16,4 +16,6 @@ Application Workflow:
 UI Mock-up Screen:
 1. This page is where user can upload photos 
 2. Result page displays the image with the suggested hashtags and also have link to share photos on social media platforms like Facebook
-![hashtag_project2](https://user-images.githubusercontent.com/38745074/112195069-c3d16e80-8bc6-11eb-9462-b5856939a84d.jpg)
+
+![hashtag suggester1](https://user-images.githubusercontent.com/38745074/114070002-6ee35880-9854-11eb-8b73-e2969d92a3f2.jpg)
+

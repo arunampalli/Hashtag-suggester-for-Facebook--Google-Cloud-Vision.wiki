@@ -19,3 +19,5 @@ UI Mock-up Screen:
 
 ![hashtag suggester1](https://user-images.githubusercontent.com/38745074/114070002-6ee35880-9854-11eb-8b73-e2969d92a3f2.jpg)
 
+![hashtagged_image](https://user-images.githubusercontent.com/38745074/114076550-a30e4780-985b-11eb-9cc6-efe59aa9aa38.jpg)
+

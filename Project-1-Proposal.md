@@ -10,9 +10,9 @@ Application Workflow:
 2. Then it verifies if uploaded picture is stored in google Datastore or not. If it’s not present then it’ll send it to Google Cloud Vision API.
 3. Google Cloud Vision API processes that image which has been sent and generate labels. 
 
-4.The labels which are above 70% for the processed images will be stored as a field of Entity in the datastore.
+4.The labels which are above 75% for the processed images will be stored as a field of Entity in the datastore.
 5. The processed image is stored as blob(binary large object) image in entity along with data like imageName, labels. We can retrieve it with the help of imageName from Datastore to application.
-6. Result page displays the image with the suggested hashtags and user can also share the picture with hashtags on social media platform such as Facebook and Instagram. 
+6. Result page displays the image with the suggested hashtags and user can also share the picture with hashtags on social media platform such as Facebook and Twitter. 
 
 UI Mock-up Screen:
 1. This page is where user can upload photos 
